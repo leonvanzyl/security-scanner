@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:/Projects/security-scanner/.claude/skills/security-scanner/references\")",
+      "Bash(cp -r \"C:/Users/leon/.claude/skills/security-scanner/references/\"* \"C:/Projects/security-scanner/.claude/skills/security-scanner/references/\")",
+      "Bash(rm -rf \"C:/Users/leon/.claude/skills/security-scanner\")"
+    ]
+  }
+}

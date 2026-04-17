@@ -1,0 +1,40 @@
+
+> notekeeper@0.1.0 dev
+> next dev
+
+ready - started server on 0.0.0.0:3000, url: http://localhost:3000
+[36minfo[39m  - Loaded env from C:\Projects\security-scanner\.env.local
+[33mwarn[39m  - [1mYou have enabled experimental feature (serverComponentsExternalPackages) in next.config.js.[22m
+[33mwarn[39m  - Experimental features are not covered by semver, and may cause unexpected or broken application behavior. Use at your own risk.
+
+[32mWe detected TypeScript in your project and reconfigured your [1mtsconfig.json[22m file for you. Strict-mode is set to [1mfalse[22m by default.[39m
+
+The following suggested values were added to your [36mtsconfig.json[39m. These values [1mcan be changed[22m to fit your project's needs:
+
+	- [36mforceConsistentCasingInFileNames[39m was set to [1mtrue[22m
+
+The following [1mmandatory changes[22m were made to your [36mtsconfig.json[39m:
+
+	- [36mmoduleResolution[39m was set to [1mnode[22m (to match webpack resolution)
+
+[35mevent[39m - compiled client and server successfully in 946 ms (303 modules)
+(node:33452) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[36mwait[39m  - compiling /page (client and server)...
+[35mevent[39m - compiled client and server successfully in 1060 ms (540 modules)
+[36mwait[39m  - compiling /notes/page (client and server)...
+[35mevent[39m - compiled client and server successfully in 352 ms (537 modules)
+[36mwait[39m  - compiling /api/notes/route (client and server)...
+[35mevent[39m - compiled successfully in 139 ms (279 modules)
+[36mwait[39m  - compiling /api/debug/route (client and server)...
+[35mevent[39m - compiled successfully in 36 ms (281 modules)
+[36mwait[39m  - compiling /api/search/route (client and server)...
+[35mevent[39m - compiled successfully in 55 ms (283 modules)
+[36mwait[39m  - compiling /api/auth/login/route (client and server)...
+[35mevent[39m - compiled successfully in 48 ms (286 modules)
+[2026-04-17T07:48:17.446Z] login_attempt { username: [32m'alice'[39m, password: [32m'password'[39m }
+[2026-04-17T07:48:17.447Z] login_success { userId: [33m2[39m, token: [32m'MjoxNzc2NDEyMDk3NDQ3'[39m }
+[36mwait[39m  - compiling /api/notes/[id]/route (client and server)...
+[35mevent[39m - compiled successfully in 44 ms (288 modules)
+[36mwait[39m  - compiling /api/admin/users/route (client and server)...
+[35mevent[39m - compiled successfully in 45 ms (290 modules)
